@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - A Year in Pixels</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .pixel-page-titel {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 2.4em;
+            color: var(--lila-dunkel);
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            position: absolute;
+            left: 12px;
+            top: 80px;
+        }
+
+        .legende {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin: 15px 0;
+        }
+
+        .legende-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 0.82em;
+            color: var(--text);
+        }
+
+        .legende-farbe {
+            width: 14px;
+            height: 14px;
+            border-radius: 2px;
+            border: 1px solid rgba(0,0,0,0.15);
+        }
+
+        .pixel-tabelle {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+
+        .pixel-tabelle th {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 0.72em;
+            color: var(--text-leicht);
+            padding: 2px 1px;
+            text-align: center;
+            font-weight: normal;
+        }
+
+        .pixel-tabelle td {
+            padding: 1px;
+            text-align: center;
+        }
+
+        .pixel-tabelle .tag-nr {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 0.7em;
+            color: var(--text-leicht);
+            padding-right: 4px;
+            text-align: right;
+            width: 18px;
+        }
+
+        .px {
+            width: 15px;
+            height: 15px;
+            border: 1px solid #e8e0f0;
+            border-radius: 2px;
+            display: inline-block;
+            cursor: pointer;
+            transition: transform 0.15s;
+        }
+
+        .px:hover {
+            transform: scale(1.3);
+            border-color: var(--lila);
+        }
+
+        /* Mood Farben */
+        .px.amazing { background: #e040fb; }
+        .px.good { background: #7e57c2; }
+        .px.productive { background: #42a5f5; }
+        .px.normal { background: #66bb6a; }
+        .px.calm { background: #81d4fa; }
+        .px.stressed { background: #ffa726; }
+        .px.bad { background: #ef5350; }
+        .px.tired { background: #8d6e63; }
+        .px.sick { background: #bdbdbd; }
+        .px.horrible { background: #424242; }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel-hand">A Year in Pixels</h1>
+        <p class="untertitel">2025</p>
+
+        <!-- Legende -->
+        <div class="legende">
+            <div class="legende-item"><div class="legende-farbe" style="background: #e040fb;"></div> amazing day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #7e57c2;"></div> good day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #42a5f5;"></div> productive</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #66bb6a;"></div> normal day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #81d4fa;"></div> calm day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #ffa726;"></div> stressed</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #ef5350;"></div> bad day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #8d6e63;"></div> tired</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #bdbdbd;"></div> sick day</div>
+            <div class="legende-item"><div class="legende-farbe" style="background: #424242;"></div> horrible</div>
+        </div>
+
+        <!-- Pixel Grid -->
+        <table class="pixel-tabelle">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>J</th><th>F</th><th>M</th><th>A</th><th>M</th><th>J</th>
+                    <th>J</th><th>A</th><th>S</th><th>O</th><th>N</th><th>D</th>
+                </tr>
+            </thead>
+            <tbody id="pixel-body">
+            </tbody>
+        </table>
+
+        <div class="deko-herzen" style="margin-top: 15px;">♥ ♥ ♥</div>
+
+        <div class="nav-leiste">
+            <a href="10-mood-board.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 11</span>
+            <a href="12-birthdays.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+    <script>
+        // Pixel-Grid generieren (31 Tage x 12 Monate)
+        var body = document.getElementById('pixel-body');
+        for (var tag = 1; tag <= 31; tag++) {
+            var row = document.createElement('tr');
+            var tagZelle = document.createElement('td');
+            tagZelle.className = 'tag-nr';
+            tagZelle.textContent = tag;
+            row.appendChild(tagZelle);
+
+            for (var monat = 0; monat < 12; monat++) {
+                var zelle = document.createElement('td');
+                var pixel = document.createElement('div');
+                pixel.className = 'px';
+                pixel.title = 'Tag ' + tag;
+                zelle.appendChild(pixel);
+                row.appendChild(zelle);
+            }
+            body.appendChild(row);
+        }
+    </script>
+
+</body>
+</html>

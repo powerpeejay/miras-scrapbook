@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Series</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .serie-titel {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 2.5em;
+            color: var(--rosa);
+            text-align: center;
+            margin: 5px 0 15px;
+        }
+
+        .filmstreifen-top, .filmstreifen-bottom {
+            display: flex;
+            background: #1a1a1a;
+            border-radius: 4px;
+            padding: 5px 10px;
+            gap: 6px;
+            align-items: center;
+            margin: 8px 0;
+        }
+
+        .film-loch {
+            width: 22px;
+            height: 16px;
+            background: white;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+
+        .serie-zeile {
+            display: grid;
+            grid-template-columns: 30px 1fr 100px;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px dotted var(--lila-hell);
+            gap: 8px;
+        }
+
+        .serie-nr {
+            font-family: 'Patrick Hand', cursive;
+            color: var(--lila);
+            text-align: right;
+            font-size: 0.95em;
+        }
+
+        .serie-name {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.05em;
+            min-height: 20px;
+            border-bottom: 1px solid var(--lila-hell);
+        }
+
+        .serie-sterne {
+            display: flex;
+            gap: 2px;
+        }
+
+        .stern {
+            width: 16px;
+            height: 16px;
+            border: 1.5px solid var(--stern);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            background: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <!-- Filmstreifen oben -->
+        <div class="filmstreifen-top">
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+        </div>
+
+        <h1 class="serie-titel">Series 📺</h1>
+
+        <div class="tracker-liste">
+            <div class="serie-zeile"><span class="serie-nr">1.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">2.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">3.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">4.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">5.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">6.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">7.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">8.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">9.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">10.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">11.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">12.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">13.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">14.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+            <div class="serie-zeile"><span class="serie-nr">15.</span><div class="serie-name"></div><div class="serie-sterne"><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div><div class="stern"></div></div></div>
+        </div>
+
+        <!-- Filmstreifen unten -->
+        <div class="filmstreifen-bottom">
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+            <div class="film-loch"></div><div class="film-loch"></div><div class="film-loch"></div>
+        </div>
+
+        <div class="nav-leiste">
+            <a href="15-movies.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 16</span>
+            <a href="17-brief-an-mich.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

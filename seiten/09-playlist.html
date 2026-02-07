@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Playlist</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .playlist-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .pl-karte {
+            border-radius: 12px;
+            padding: 14px;
+            min-height: 160px;
+        }
+
+        .pl-karte h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        .pl-karte.happy {
+            background: linear-gradient(135deg, #fff9c4, #fff176);
+            border: 2px solid #fdd835;
+        }
+        .pl-karte.happy h3 { color: #f57f17; }
+
+        .pl-karte.sad {
+            background: linear-gradient(135deg, #e3f4fb, #90caf9);
+            border: 2px solid #64b5f6;
+        }
+        .pl-karte.sad h3 { color: #1565c0; }
+
+        .pl-karte.chill {
+            background: linear-gradient(135deg, #e8f5e9, #a5d6a7);
+            border: 2px solid #66bb6a;
+        }
+        .pl-karte.chill h3 { color: #2e7d32; }
+
+        .pl-karte.party {
+            background: linear-gradient(135deg, #fce4ec, #f48fb1);
+            border: 2px solid #ec407a;
+        }
+        .pl-karte.party h3 { color: #c2185b; }
+
+        .pl-karte.love {
+            background: linear-gradient(135deg, var(--lila-hell), #ce93d8);
+            border: 2px solid var(--lila);
+        }
+        .pl-karte.love h3 { color: var(--lila-dunkel); }
+
+        .pl-karte.motivation {
+            background: linear-gradient(135deg, #fff3e0, #ffcc80);
+            border: 2px solid #ffa726;
+        }
+        .pl-karte.motivation h3 { color: #e65100; }
+
+        .song-zeile {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1em;
+            padding: 3px 0;
+            border-bottom: 1px dotted rgba(0,0,0,0.1);
+            min-height: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel">Playlist 🎧</h1>
+        <p class="untertitel">Songs für jede Stimmung</p>
+
+        <div class="playlist-grid">
+            <div class="pl-karte happy">
+                <h3>☀️ Happy Vibes</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+
+            <div class="pl-karte sad">
+                <h3>🌧️ Sad Hours</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+
+            <div class="pl-karte chill">
+                <h3>🌿 Chill & Relax</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+
+            <div class="pl-karte party">
+                <h3>🎉 Party Mode</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+
+            <div class="pl-karte love">
+                <h3>💜 Love Songs</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+
+            <div class="pl-karte motivation">
+                <h3>💪 Motivation</h3>
+                <div class="song-zeile">1. ________________</div>
+                <div class="song-zeile">2. ________________</div>
+                <div class="song-zeile">3. ________________</div>
+                <div class="song-zeile">4. ________________</div>
+            </div>
+        </div>
+
+        <div class="deko-herzen">♥ 🎵 ♥ 🎵 ♥</div>
+
+        <div class="nav-leiste">
+            <a href="08-spotify-wrapped.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 9</span>
+            <a href="10-mood-board.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

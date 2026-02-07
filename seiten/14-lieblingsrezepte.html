@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Lieblingsrezepte</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .snack-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin: 15px 0;
+        }
+
+        .snack-karte {
+            border: 2px solid var(--lila);
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .snack-karte:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        .snack-karte:nth-child(2) { border-color: var(--rosa); }
+        .snack-karte:nth-child(3) { border-color: var(--hellblau); }
+        .snack-karte:nth-child(5) { border-color: var(--rosa); }
+        .snack-karte:nth-child(6) { border-color: var(--hellblau); }
+
+        .snack-emoji {
+            font-size: 2.2em;
+            margin-bottom: 5px;
+        }
+
+        .snack-name {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1em;
+            color: var(--text);
+        }
+
+        .snack-rating {
+            color: var(--stern);
+            font-size: 0.85em;
+            letter-spacing: 2px;
+            margin-top: 3px;
+        }
+
+        .rezept-box {
+            border: 2px solid var(--rosa);
+            border-radius: 12px;
+            padding: 18px;
+            margin: 20px 0;
+            background: var(--rosa-hell);
+        }
+
+        .rezept-box h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.3em;
+            color: var(--lila-dunkel);
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .rezept-zeile {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.05em;
+            padding: 5px 0;
+            border-bottom: 1px dotted var(--rosa);
+            min-height: 25px;
+        }
+
+        .ranking-box {
+            border: 2px solid var(--lila);
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .ranking-box h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            color: var(--lila-dunkel);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .ranking-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 0;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.05em;
+            border-bottom: 1px dotted var(--lila-hell);
+        }
+
+        .ranking-nr {
+            font-size: 1.3em;
+            min-width: 25px;
+        }
+
+        .ranking-nr.gold { color: #fdd835; }
+        .ranking-nr.silber { color: #bdbdbd; }
+        .ranking-nr.bronze { color: #8d6e63; }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel">Lieblingssnacks 🍫</h1>
+        <p class="untertitel">Die leckersten Sachen der Welt!</p>
+
+        <!-- Snack Favoriten -->
+        <div class="snack-grid">
+            <div class="snack-karte">
+                <div class="snack-emoji">🍟</div>
+                <div class="snack-name">Chips</div>
+                <div class="snack-rating">★★★★★</div>
+            </div>
+            <div class="snack-karte">
+                <div class="snack-emoji">🍫</div>
+                <div class="snack-name">Schokolade</div>
+                <div class="snack-rating">★★★★★</div>
+            </div>
+            <div class="snack-karte">
+                <div class="snack-emoji">🍕</div>
+                <div class="snack-name">______</div>
+                <div class="snack-rating">★★★★☆</div>
+            </div>
+            <div class="snack-karte">
+                <div class="snack-emoji">🍦</div>
+                <div class="snack-name">______</div>
+                <div class="snack-rating">★★★★☆</div>
+            </div>
+            <div class="snack-karte">
+                <div class="snack-emoji">🧁</div>
+                <div class="snack-name">______</div>
+                <div class="snack-rating">★★★★☆</div>
+            </div>
+            <div class="snack-karte">
+                <div class="snack-emoji">🥤</div>
+                <div class="snack-name">______</div>
+                <div class="snack-rating">★★★☆☆</div>
+            </div>
+        </div>
+
+        <!-- Ranking -->
+        <div class="ranking-box">
+            <h3>🏆 Mein Snack-Ranking</h3>
+            <div class="ranking-item">
+                <span class="ranking-nr gold">🥇</span>
+                <span>_________________________</span>
+            </div>
+            <div class="ranking-item">
+                <span class="ranking-nr silber">🥈</span>
+                <span>_________________________</span>
+            </div>
+            <div class="ranking-item">
+                <span class="ranking-nr bronze">🥉</span>
+                <span>_________________________</span>
+            </div>
+        </div>
+
+        <!-- Einfaches Rezept -->
+        <div class="rezept-box">
+            <h3>📝 Mein Lieblingsrezept</h3>
+            <div class="rezept-zeile"><strong>Name:</strong> ________________</div>
+            <div class="rezept-zeile"><strong>Man braucht:</strong> ________________</div>
+            <div class="rezept-zeile"><strong>So geht's:</strong> ________________</div>
+            <div class="rezept-zeile">________________</div>
+        </div>
+
+        <div class="nav-leiste">
+            <a href="13-bucket-list.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 14</span>
+            <a href="15-movies.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

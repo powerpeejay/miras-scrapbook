@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Taylor Swift Fan Page</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .ts-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .ts-header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.5em;
+            background: linear-gradient(135deg, var(--lila-dunkel), var(--rosa));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .ts-subtitle {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            color: var(--text-leicht);
+        }
+
+        .eras-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin: 15px 0;
+        }
+
+        .era-box {
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 0.95em;
+            color: white;
+            min-height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .era-debut { background: linear-gradient(135deg, #7ec8b0, #5bb89a); }
+        .era-fearless { background: linear-gradient(135deg, #f7d26b, #e8b930); }
+        .era-speaknow { background: linear-gradient(135deg, #a855a8, #8b3d8b); }
+        .era-red { background: linear-gradient(135deg, #c0392b, #a93226); }
+        .era-1989 { background: linear-gradient(135deg, #85c1e9, #5dade2); }
+        .era-reputation { background: linear-gradient(135deg, #2c3e50, #1a252f); }
+        .era-lover { background: linear-gradient(135deg, #f48fb1, #e91e8c); }
+        .era-folklore { background: linear-gradient(135deg, #b0bec5, #90a4ae); }
+        .era-evermore { background: linear-gradient(135deg, #8d6e63, #6d4c41); }
+        .era-midnights { background: linear-gradient(135deg, #1a237e, #283593); }
+        .era-ttpd { background: linear-gradient(135deg, #f5f5dc, #d4c5a9); color: #5d4e37; }
+
+        .fav-songs-box {
+            border: 2px solid var(--lila);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .fav-songs-box h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            color: var(--lila-dunkel);
+            margin-bottom: 8px;
+        }
+
+        .ts-quote {
+            background: var(--rosa-hell);
+            border-left: 4px solid var(--rosa);
+            border-radius: 0 10px 10px 0;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.15em;
+            color: var(--text);
+            font-style: italic;
+        }
+
+        .ts-quote .quote-source {
+            display: block;
+            text-align: right;
+            font-size: 0.85em;
+            color: var(--text-leicht);
+            margin-top: 5px;
+            font-style: normal;
+        }
+
+        .foto-platz-ts {
+            border: 2px dashed var(--rosa);
+            border-radius: 10px;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-leicht);
+            font-family: 'Patrick Hand', cursive;
+            background: var(--rosa-hell);
+            margin: 15px 0;
+            font-size: 1.1em;
+        }
+
+        .fav-era {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .fav-era .label {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1em;
+            color: var(--text-leicht);
+        }
+
+        .fav-era .wert {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.8em;
+            color: var(--lila-dunkel);
+            border-bottom: 2px dotted var(--lila);
+            padding-bottom: 3px;
+            min-width: 150px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <div class="ts-header">
+            <h1>Taylor Swift</h1>
+            <div class="ts-subtitle">Fan Page 🎤✨</div>
+        </div>
+
+        <div class="deko-sterne">★ ✦ ★ ✦ ★</div>
+
+        <!-- Eras -->
+        <div style="font-family: 'Patrick Hand', cursive; font-size: 1.15em; color: var(--lila-dunkel); margin: 10px 0;">The Eras:</div>
+        <div class="eras-grid">
+            <div class="era-box era-debut">Debut 🌿</div>
+            <div class="era-box era-fearless">Fearless ⭐</div>
+            <div class="era-box era-speaknow">Speak Now 💜</div>
+            <div class="era-box era-red">Red ❤️</div>
+            <div class="era-box era-1989">1989 🌊</div>
+            <div class="era-box era-reputation">reputation 🐍</div>
+            <div class="era-box era-lover">Lover 💕</div>
+            <div class="era-box era-folklore">folklore 🌿</div>
+            <div class="era-box era-evermore">evermore 🍂</div>
+            <div class="era-box era-midnights">Midnights 🌙</div>
+            <div class="era-box era-ttpd">TTPD 📖</div>
+        </div>
+
+        <!-- Fav Era -->
+        <div class="fav-era">
+            <div class="label">Meine Lieblings-Era:</div>
+            <div class="wert">_______</div>
+        </div>
+
+        <!-- Lieblingssongs -->
+        <div class="fav-songs-box">
+            <h3>🎵 Meine Top 5 Taylor Songs:</h3>
+            <ol class="scrapbook-liste" style="list-style: none; counter-reset: song;">
+                <li>Wildest Dreams</li>
+                <li>Bad Blood</li>
+                <li>Love Story</li>
+                <li>New Romantics</li>
+                <li>Florida!!</li>
+            </ol>
+        </div>
+
+        <!-- Zitat -->
+        <div class="ts-quote">
+            „Long story short, I survived."
+            <span class="quote-source">— Taylor Swift, long story short</span>
+        </div>
+
+        <!-- Foto-Platz -->
+        <div class="foto-platz-ts">📸 Hier kommt dein Lieblings-Taylor-Foto hin!</div>
+
+        <div class="nav-leiste">
+            <a href="06-meine-freunde.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 7</span>
+            <a href="08-spotify-wrapped.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

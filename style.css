@@ -1,0 +1,626 @@
+/* ========================================
+   MIRAS SCRAPBOOK -- Gemeinsames Styling
+   Farben: Rosa, Lila, Hellblau
+   Stil: Bunt & Fröhlich
+   ======================================== */
+
+/* Google Fonts: Handschrift + Rund & Fröhlich */
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Quicksand:wght@400;600;700&family=Pacifico&display=swap');
+
+/* ---- Grundfarben ---- */
+:root {
+    --rosa: #f2a6c4;
+    --rosa-hell: #fce4ec;
+    --lila: #b388d9;
+    --lila-dunkel: #8e5cbf;
+    --lila-hell: #ede0f7;
+    --hellblau: #9fd4e8;
+    --hellblau-hell: #e3f4fb;
+    --weiss: #ffffff;
+    --text: #4a3560;
+    --text-leicht: #7c6992;
+    --herz: #e57ab0;
+    --stern: #f7c948;
+
+    /* Seitenformat für Druck (ca. 6x9 inch = gängiges Buchformat) */
+    --seiten-breite: 600px;
+    --seiten-hoehe: 850px;
+}
+
+/* ---- Basis ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, var(--lila-hell) 0%, var(--rosa-hell) 50%, var(--hellblau-hell) 100%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* ---- Seiten-Container (wie eine Buchseite) ---- */
+.seite {
+    width: var(--seiten-breite);
+    min-height: var(--seiten-hoehe);
+    background: var(--weiss);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(142, 92, 191, 0.15);
+    padding: 40px;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    /* Karierter Hintergrund wie Miras Notizbuch */
+    background-image:
+        linear-gradient(rgba(180, 160, 210, 0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(180, 160, 210, 0.12) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* ---- Seitentitel ---- */
+.seiten-titel {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.4em;
+    text-align: center;
+    margin-bottom: 25px;
+    background: linear-gradient(135deg, var(--lila-dunkel), var(--rosa));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.seiten-titel-hand {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 2.6em;
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--lila-dunkel);
+}
+
+/* ---- Untertitel ---- */
+.untertitel {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.3em;
+    color: var(--rosa);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ---- Dekorative Elemente ---- */
+.deko-herzen {
+    text-align: center;
+    font-size: 0.8em;
+    letter-spacing: 8px;
+    margin: 10px 0;
+    color: var(--herz);
+}
+
+.deko-sterne {
+    text-align: center;
+    font-size: 0.8em;
+    letter-spacing: 8px;
+    margin: 10px 0;
+    color: var(--stern);
+}
+
+.deko-linie {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--lila), var(--rosa), var(--hellblau), transparent);
+    margin: 20px 0;
+}
+
+.deko-punkte {
+    text-align: center;
+    letter-spacing: 12px;
+    color: var(--lila);
+    margin: 15px 0;
+    font-size: 1.2em;
+}
+
+/* ---- Rahmen / Box (wie in Miras Vorlagen) ---- */
+.rahmen {
+    border: 2px solid var(--lila);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+.rahmen-rosa {
+    border-color: var(--rosa);
+}
+
+.rahmen-blau {
+    border-color: var(--hellblau);
+}
+
+.rahmen-doppelt {
+    border: 3px double var(--lila);
+    border-radius: 12px;
+    padding: 18px;
+    margin: 12px 0;
+}
+
+/* ---- Herz-Container (wie "Things I Love" Seite) ---- */
+.herz-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.herz-item {
+    background: var(--lila-hell);
+    border: 2px solid var(--lila);
+    border-radius: 50%;
+    width: 110px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.05em;
+    color: var(--text);
+    padding: 10px;
+    transition: transform 0.2s;
+}
+
+.herz-item:hover {
+    transform: scale(1.08) rotate(-2deg);
+}
+
+/* ---- Listen ---- */
+.scrapbook-liste {
+    list-style: none;
+    padding: 0;
+}
+
+.scrapbook-liste li {
+    padding: 8px 0 8px 25px;
+    position: relative;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.15em;
+}
+
+.scrapbook-liste li::before {
+    content: '♥';
+    position: absolute;
+    left: 0;
+    color: var(--herz);
+}
+
+.scrapbook-liste.sterne li::before {
+    content: '✦';
+    color: var(--stern);
+}
+
+.scrapbook-liste.pfeil li::before {
+    content: '→';
+    color: var(--lila);
+}
+
+/* ---- Grid / Raster Layouts ---- */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+/* ---- Profil-Karte (About Me) ---- */
+.profil-karte {
+    border: 2px solid var(--lila);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.profil-zeile {
+    display: flex;
+    padding: 6px 0;
+    border-bottom: 1px dotted var(--lila-hell);
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.1em;
+}
+
+.profil-zeile:last-child {
+    border-bottom: none;
+}
+
+.profil-label {
+    font-weight: 700;
+    color: var(--lila-dunkel);
+    min-width: 140px;
+}
+
+.profil-wert {
+    color: var(--rosa);
+}
+
+/* ---- Likes / Dislikes (About Me) ---- */
+.likes-dislikes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.likes-box, .dislikes-box {
+    border: 2px solid var(--lila);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.likes-box h3, .dislikes-box h3 {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.3em;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.likes-box h3 { color: var(--rosa); }
+.dislikes-box h3 { color: var(--text-leicht); }
+
+/* ---- Farb-Klecks (wie Miras fav colour) ---- */
+.farb-klecks {
+    width: 100px;
+    height: 90px;
+    background: var(--rosa);
+    border-radius: 45% 55% 50% 50% / 55% 45% 55% 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* ---- Kalender-Grid (Birthdays) ---- */
+.kalender-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.kalender-monat {
+    border: 2px solid var(--lila);
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    min-height: 70px;
+}
+
+.kalender-monat .monat-name {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.1em;
+    color: var(--lila-dunkel);
+    border-bottom: 1px solid var(--lila-hell);
+    padding-bottom: 4px;
+    margin-bottom: 6px;
+}
+
+.kalender-monat .geburtstag {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1em;
+    color: var(--text);
+}
+
+/* ---- Pixel-Grid (Year in Pixels) ---- */
+.pixel-grid {
+    display: grid;
+    gap: 2px;
+}
+
+.pixel-grid .pixel {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #e0d5eb;
+    border-radius: 2px;
+}
+
+/* Pixel Farben */
+.pixel.amazing { background: #e040fb; }
+.pixel.good { background: #7e57c2; }
+.pixel.productive { background: #42a5f5; }
+.pixel.normal { background: #66bb6a; }
+.pixel.calm { background: #81d4fa; }
+.pixel.stressed { background: #ffa726; }
+.pixel.bad { background: #ef5350; }
+.pixel.tired { background: #8d6e63; }
+.pixel.sick { background: #bdbdbd; }
+.pixel.horrible { background: #424242; }
+
+/* ---- Tracker (Movies / Series) ---- */
+.tracker-zeile {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dotted var(--lila-hell);
+    gap: 10px;
+}
+
+.tracker-nummer {
+    font-family: 'Patrick Hand', cursive;
+    color: var(--lila);
+    min-width: 25px;
+}
+
+.tracker-titel {
+    flex: 1;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.05em;
+    border-bottom: 1px solid var(--lila-hell);
+    min-height: 20px;
+}
+
+.tracker-sterne {
+    color: var(--stern);
+    letter-spacing: 2px;
+}
+
+.filmstreifen {
+    display: flex;
+    gap: 0;
+    height: 35px;
+    background: #1a1a1a;
+    border-radius: 3px;
+    padding: 4px 8px;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.filmstreifen .loch {
+    width: 18px;
+    height: 14px;
+    background: var(--weiss);
+    border-radius: 2px;
+    margin: 0 4px;
+}
+
+/* ---- Top 3 Kategorie ---- */
+.top3-kategorie {
+    margin-bottom: 15px;
+}
+
+.top3-kategorie h3 {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.15em;
+    color: var(--rosa);
+    background: var(--rosa-hell);
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+/* ---- Spotify Wrapped ---- */
+.spotify-box {
+    background: linear-gradient(135deg, #1db954 0%, #1ed760 100%);
+    color: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.spotify-box h3 {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+
+.spotify-box ol {
+    padding-left: 20px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.05em;
+}
+
+.spotify-box ol li {
+    padding: 3px 0;
+}
+
+.spotify-stat {
+    font-family: 'Pacifico', cursive;
+    font-size: 2em;
+    text-align: center;
+    color: var(--lila-dunkel);
+    margin: 10px 0;
+}
+
+/* ---- Playlist-Karten ---- */
+.playlist-karte {
+    border-radius: 10px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+.playlist-karte.happy { background: linear-gradient(135deg, #fff9c4, #fff176); }
+.playlist-karte.sad { background: linear-gradient(135deg, #e3f4fb, #90caf9); }
+.playlist-karte.chill { background: linear-gradient(135deg, #e8f5e9, #a5d6a7); }
+.playlist-karte.party { background: linear-gradient(135deg, #fce4ec, #f48fb1); }
+
+.playlist-karte h3 {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.15em;
+    margin-bottom: 6px;
+}
+
+/* ---- Bucket List ---- */
+.bucket-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.1em;
+}
+
+.bucket-checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--lila);
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* ---- Brief (Letter) ---- */
+.brief {
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.15em;
+    line-height: 1.8;
+    padding: 20px;
+    background: var(--rosa-hell);
+    border-radius: 10px;
+    border-left: 4px solid var(--rosa);
+}
+
+/* ---- Foto-Platzhalter ---- */
+.foto-platz {
+    border: 2px dashed var(--lila);
+    border-radius: 8px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-leicht);
+    font-family: 'Patrick Hand', cursive;
+    background: var(--lila-hell);
+}
+
+/* ---- Navigation (Vor/Zurück) ---- */
+.nav-leiste {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 2px solid var(--lila-hell);
+}
+
+.nav-link {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    color: var(--lila-dunkel);
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 2px solid var(--lila);
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+
+.nav-link:hover {
+    background: var(--lila);
+    color: white;
+}
+
+.nav-seite {
+    font-family: 'Patrick Hand', cursive;
+    color: var(--text-leicht);
+}
+
+/* ---- Index / Übersichtsseite ---- */
+.buch-cover {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.buch-cover h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3em;
+    background: linear-gradient(135deg, var(--lila-dunkel), var(--rosa), var(--hellblau));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+.seiten-liste {
+    list-style: none;
+    padding: 0;
+}
+
+.seiten-liste li {
+    margin: 6px 0;
+}
+
+.seiten-liste a {
+    display: block;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.2em;
+    color: var(--text);
+    background: var(--weiss);
+    border: 2px solid var(--lila-hell);
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.seiten-liste a:hover {
+    border-color: var(--lila);
+    background: var(--lila-hell);
+    transform: translateX(5px);
+}
+
+.seiten-liste .seiten-nr {
+    color: var(--lila);
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+/* ---- Mood Board ---- */
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.mood-item {
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 1.05em;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---- Druckformat ---- */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .seite {
+        box-shadow: none;
+        border-radius: 0;
+        margin: 0;
+        padding: 30px;
+        page-break-after: always;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .nav-leiste {
+        display: none;
+    }
+}

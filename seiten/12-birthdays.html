@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Birthday's</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .birthday-titel {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.5em;
+            text-align: center;
+            color: var(--lila-dunkel);
+            margin-bottom: 5px;
+        }
+
+        .balloon {
+            text-align: center;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+
+        .birthday-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .monat-box {
+            border: 2px solid var(--lila);
+            border-radius: 10px;
+            padding: 10px;
+            min-height: 80px;
+        }
+
+        .monat-box:nth-child(3n+2) {
+            border-color: var(--rosa);
+        }
+
+        .monat-box:nth-child(3n) {
+            border-color: var(--hellblau);
+        }
+
+        .monat-name {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.15em;
+            color: var(--lila-dunkel);
+            text-align: center;
+            border-bottom: 1px solid var(--lila-hell);
+            padding-bottom: 4px;
+            margin-bottom: 8px;
+        }
+
+        .monat-box:nth-child(3n+2) .monat-name {
+            color: var(--rosa);
+            border-color: var(--rosa-hell);
+        }
+
+        .monat-box:nth-child(3n) .monat-name {
+            color: var(--hellblau);
+            border-color: var(--hellblau-hell);
+        }
+
+        .geburtstag-eintrag {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1em;
+            color: var(--text);
+            padding: 2px 0;
+            min-height: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="birthday-titel">Birthday's</h1>
+        <div class="balloon">🎈🎈🎈</div>
+
+        <div class="birthday-grid">
+            <div class="monat-box">
+                <div class="monat-name">Jan</div>
+                <div class="geburtstag-eintrag">9. Mama 💜</div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Feb</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Mar</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Apr</div>
+                <div class="geburtstag-eintrag">5. Laura 💕</div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">May</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">June</div>
+                <div class="geburtstag-eintrag">13. Mira 🎂✨</div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">July</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Aug</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Sep</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Oct</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Nov</div>
+                <div class="geburtstag-eintrag"></div>
+            </div>
+            <div class="monat-box">
+                <div class="monat-name">Dec</div>
+                <div class="geburtstag-eintrag">28. Papa 💙</div>
+            </div>
+        </div>
+
+        <div class="deko-sterne" style="margin-top: 20px;">🎂 ✦ 🎁 ✦ 🎂</div>
+
+        <div class="nav-leiste">
+            <a href="11-year-in-pixels.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 12</span>
+            <a href="13-bucket-list.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

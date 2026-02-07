@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Things I Love</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .herz-wolke {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+            padding: 20px 10px;
+        }
+
+        .herz-love {
+            position: relative;
+            width: 120px;
+            height: 105px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.05em;
+            color: var(--text);
+            padding: 10px;
+            cursor: default;
+            transition: transform 0.2s;
+        }
+
+        .herz-love:hover {
+            transform: scale(1.1) rotate(-3deg);
+        }
+
+        /* Herz-Form mit CSS */
+        .herz-love::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--lila-hell);
+            border: 2px solid var(--lila);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .herz-love:nth-child(odd)::before {
+            border-color: var(--rosa);
+            background: var(--rosa-hell);
+        }
+
+        .herz-love:nth-child(3n)::before {
+            border-color: var(--hellblau);
+            background: var(--hellblau-hell);
+        }
+
+        .herz-love span {
+            z-index: 1;
+        }
+
+        .mini-herzen {
+            position: absolute;
+            font-size: 0.5em;
+            color: var(--herz);
+        }
+
+        .mini-herzen.oben-rechts { top: 5px; right: 10px; }
+        .mini-herzen.unten-links { bottom: 8px; left: 12px; }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel-hand">things I love</h1>
+        <div class="deko-herzen">♥ ♥ ♥ ♥ ♥</div>
+
+        <div class="herz-wolke">
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Music 🎵</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Friends 💜</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Taylor Swift 🎤</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Shopping 🛍️</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Books 📚</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Family 🏠</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Cats 🐱</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Paint 🎨</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Chips 🍟</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Tennis 🎾</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Chocolate 🍫</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Sleep 😴</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Sunset 🌅</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen unten-links">♥</span>
+                <span>Art 🖌️</span>
+            </div>
+            <div class="herz-love">
+                <span class="mini-herzen oben-rechts">♥</span>
+                <span>Glitter ✨</span>
+            </div>
+        </div>
+
+        <div class="deko-herzen">♥ ♥ ♥</div>
+
+        <div class="nav-leiste">
+            <a href="03-about-me.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 4</span>
+            <a href="05-top-3.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

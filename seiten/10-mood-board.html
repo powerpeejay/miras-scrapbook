@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Mood Board</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .mood-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .mood-tile {
+            border-radius: 10px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.05em;
+            min-height: 80px;
+            transition: transform 0.2s;
+        }
+
+        .mood-tile:hover {
+            transform: scale(1.05);
+        }
+
+        .mood-tile.gross {
+            grid-column: span 2;
+            min-height: 100px;
+        }
+
+        .mood-tile.hoch {
+            grid-row: span 2;
+        }
+
+        /* Verschiedene Farbtöne */
+        .mood-tile.rosa { background: var(--rosa-hell); border: 2px solid var(--rosa); color: #c2185b; }
+        .mood-tile.lila { background: var(--lila-hell); border: 2px solid var(--lila); color: var(--lila-dunkel); }
+        .mood-tile.blau { background: var(--hellblau-hell); border: 2px solid var(--hellblau); color: #0277bd; }
+        .mood-tile.gelb { background: #fff9c4; border: 2px solid #fdd835; color: #f57f17; }
+        .mood-tile.gruen { background: #e8f5e9; border: 2px solid #66bb6a; color: #2e7d32; }
+        .mood-tile.orange { background: #fff3e0; border: 2px solid #ffb74d; color: #e65100; }
+
+        .mood-tile .emoji {
+            font-size: 1.8em;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .mood-beschreibung {
+            text-align: center;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1em;
+            color: var(--text-leicht);
+            margin: 15px 0;
+            font-style: italic;
+        }
+
+        .foto-reihe {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .foto-platz-mini {
+            border: 2px dashed var(--lila);
+            border-radius: 8px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Patrick Hand', cursive;
+            color: var(--text-leicht);
+            background: var(--lila-hell);
+            font-size: 0.9em;
+        }
+
+        .foto-platz-mini:nth-child(2) {
+            border-color: var(--rosa);
+            background: var(--rosa-hell);
+        }
+
+        .foto-platz-mini:nth-child(3) {
+            border-color: var(--hellblau);
+            background: var(--hellblau-hell);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel">Mood Board</h1>
+        <p class="untertitel">Meine Ästhetik & Vibes ✨</p>
+
+        <div class="mood-layout">
+            <div class="mood-tile rosa gross">
+                <div>
+                    <span class="emoji">🌸</span>
+                    Rosa & Lila Vibes
+                </div>
+            </div>
+            <div class="mood-tile lila hoch">
+                <div>
+                    <span class="emoji">✨</span>
+                    Glitter & Sparkle
+                </div>
+            </div>
+            <div class="mood-tile blau">
+                <div>
+                    <span class="emoji">🌅</span>
+                    Sunsets
+                </div>
+            </div>
+            <div class="mood-tile gelb">
+                <div>
+                    <span class="emoji">☀️</span>
+                    Good Vibes
+                </div>
+            </div>
+            <div class="mood-tile gruen">
+                <div>
+                    <span class="emoji">🎨</span>
+                    Art & Kreativität
+                </div>
+            </div>
+            <div class="mood-tile rosa">
+                <div>
+                    <span class="emoji">🎵</span>
+                    Musik
+                </div>
+            </div>
+            <div class="mood-tile orange gross">
+                <div>
+                    <span class="emoji">📌</span>
+                    Pinterest Aesthetic
+                </div>
+            </div>
+            <div class="mood-tile lila">
+                <div>
+                    <span class="emoji">🐱</span>
+                    Cozy Cat Vibes
+                </div>
+            </div>
+            <div class="mood-tile blau">
+                <div>
+                    <span class="emoji">📚</span>
+                    Bücher
+                </div>
+            </div>
+        </div>
+
+        <div class="mood-beschreibung">
+            „Mein Stil in einem Wort: ________________"
+        </div>
+
+        <!-- Foto-Plätze für Pinterest-ähnliche Bilder -->
+        <div class="foto-reihe">
+            <div class="foto-platz-mini">📸 Foto 1</div>
+            <div class="foto-platz-mini">📸 Foto 2</div>
+            <div class="foto-platz-mini">📸 Foto 3</div>
+        </div>
+
+        <div class="nav-leiste">
+            <a href="09-playlist.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 10</span>
+            <a href="11-year-in-pixels.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

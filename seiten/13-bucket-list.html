@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Bucket List</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .bucket-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 15px 0;
+        }
+
+        .bucket-spalte h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            color: var(--lila-dunkel);
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--lila-hell);
+        }
+
+        .bucket-zeile {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 0;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.08em;
+            border-bottom: 1px dotted var(--lila-hell);
+        }
+
+        .checkbox {
+            width: 18px;
+            height: 18px;
+            border: 2px solid var(--lila);
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+
+        .bucket-text {
+            min-height: 18px;
+            flex: 1;
+            border-bottom: 1px solid transparent;
+        }
+
+        .bucket-vorgefuellt {
+            color: var(--text);
+        }
+
+        .bucket-leer {
+            border-bottom: 1px dotted var(--lila-hell);
+            color: var(--text-leicht);
+        }
+
+        .traum-box {
+            border: 2px solid var(--rosa);
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 20px;
+            background: var(--rosa-hell);
+            text-align: center;
+        }
+
+        .traum-box h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.2em;
+            color: var(--lila-dunkel);
+            margin-bottom: 8px;
+        }
+
+        .traum-box p {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1em;
+            color: var(--text);
+            min-height: 25px;
+            border-bottom: 2px dotted var(--rosa);
+            padding: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel">Bucket List ✈️</h1>
+        <p class="untertitel">Dinge, die ich noch erleben will ✨</p>
+
+        <div class="bucket-grid">
+            <div class="bucket-spalte">
+                <h3>🌍 Reisen & Orte</h3>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+            </div>
+
+            <div class="bucket-spalte">
+                <h3>⭐ Erlebnisse</h3>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bucket-grid">
+            <div class="bucket-spalte">
+                <h3>🎯 Ziele</h3>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+            </div>
+
+            <div class="bucket-spalte">
+                <h3>💫 Wünsche</h3>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+                <div class="bucket-zeile">
+                    <div class="checkbox"></div>
+                    <span class="bucket-text bucket-leer">________________</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="traum-box">
+            <h3>🌟 Mein größter Traum:</h3>
+            <p>________________________________</p>
+        </div>
+
+        <div class="nav-leiste">
+            <a href="12-birthdays.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 13</span>
+            <a href="14-lieblingsrezepte.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

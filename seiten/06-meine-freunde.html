@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Meine Freunde</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .freunde-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin: 15px 0;
+        }
+
+        .freund-karte {
+            border: 2px solid var(--lila);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .freund-karte:hover {
+            transform: rotate(-1deg) scale(1.02);
+        }
+
+        .freund-karte:nth-child(2) { border-color: var(--rosa); }
+        .freund-karte:nth-child(3) { border-color: var(--hellblau); }
+        .freund-karte:nth-child(4) { border-color: var(--lila); }
+
+        .freund-foto {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px dashed var(--lila);
+            margin: 0 auto 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5em;
+            background: var(--lila-hell);
+        }
+
+        .freund-karte:nth-child(2) .freund-foto { border-color: var(--rosa); background: var(--rosa-hell); }
+        .freund-karte:nth-child(3) .freund-foto { border-color: var(--hellblau); background: var(--hellblau-hell); }
+
+        .freund-name {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.4em;
+            color: var(--lila-dunkel);
+            margin-bottom: 5px;
+            border-bottom: 2px dotted var(--lila-hell);
+            padding-bottom: 4px;
+            min-height: 30px;
+        }
+
+        .freund-detail {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1em;
+            color: var(--text-leicht);
+            margin: 3px 0;
+        }
+
+        .freund-detail .label {
+            color: var(--rosa);
+        }
+
+        .zusammen-box {
+            border: 2px solid var(--rosa);
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 20px;
+            text-align: center;
+            background: var(--rosa-hell);
+        }
+
+        .zusammen-box h3 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.3em;
+            color: var(--lila-dunkel);
+            margin-bottom: 10px;
+        }
+
+        .zusammen-box p {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1em;
+            color: var(--text);
+            min-height: 40px;
+            border-bottom: 1px dotted var(--rosa);
+            padding: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="seite">
+        <h1 class="seiten-titel">Meine Freunde</h1>
+        <p class="untertitel">Die besten Menschen in meinem Leben 💜</p>
+
+        <div class="freunde-grid">
+            <div class="freund-karte">
+                <div class="freund-foto">👩</div>
+                <div class="freund-name">_______</div>
+                <div class="freund-detail"><span class="label">Kenne ich seit:</span> ____</div>
+                <div class="freund-detail"><span class="label">Wir mögen beide:</span> ____</div>
+            </div>
+            <div class="freund-karte">
+                <div class="freund-foto">👩</div>
+                <div class="freund-name">_______</div>
+                <div class="freund-detail"><span class="label">Kenne ich seit:</span> ____</div>
+                <div class="freund-detail"><span class="label">Wir mögen beide:</span> ____</div>
+            </div>
+            <div class="freund-karte">
+                <div class="freund-foto">👩</div>
+                <div class="freund-name">_______</div>
+                <div class="freund-detail"><span class="label">Kenne ich seit:</span> ____</div>
+                <div class="freund-detail"><span class="label">Wir mögen beide:</span> ____</div>
+            </div>
+            <div class="freund-karte">
+                <div class="freund-foto">👩</div>
+                <div class="freund-name">_______</div>
+                <div class="freund-detail"><span class="label">Kenne ich seit:</span> ____</div>
+                <div class="freund-detail"><span class="label">Wir mögen beide:</span> ____</div>
+            </div>
+        </div>
+
+        <div class="zusammen-box">
+            <h3>Was wir am liebsten zusammen machen: ✨</h3>
+            <p>________________________________</p>
+        </div>
+
+        <div class="nav-leiste">
+            <a href="05-top-3.html" class="nav-link">← Zurück</a>
+            <span class="nav-seite">Seite 6</span>
+            <a href="07-taylor-swift.html" class="nav-link">Weiter →</a>
+        </div>
+    </div>
+
+</body>
+</html>

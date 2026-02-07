@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miras Scrapbook - Cover</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .cover-seite {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: var(--seiten-hoehe);
+            background: linear-gradient(135deg, var(--lila-hell) 0%, var(--rosa-hell) 40%, var(--hellblau-hell) 100%);
+            background-image:
+                radial-gradient(circle at 15% 25%, rgba(242, 166, 196, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 85% 75%, rgba(179, 136, 217, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(159, 212, 232, 0.2) 0%, transparent 60%),
+                linear-gradient(rgba(180, 160, 210, 0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(180, 160, 210, 0.08) 1px, transparent 1px);
+            background-size: 100%, 100%, 100%, 20px 20px, 20px 20px;
+            text-align: center;
+            padding: 60px 40px;
+        }
+
+        .cover-deko-oben, .cover-deko-unten {
+            font-size: 1.5em;
+            letter-spacing: 15px;
+            margin: 15px 0;
+        }
+
+        .cover-titel {
+            font-family: 'Pacifico', cursive;
+            font-size: 3.5em;
+            background: linear-gradient(135deg, var(--lila-dunkel), var(--rosa), var(--lila));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 20px 0;
+            line-height: 1.3;
+        }
+
+        .cover-name {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.8em;
+            color: var(--lila-dunkel);
+            margin: 10px 0;
+        }
+
+        .cover-jahr {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 1.2em;
+            color: var(--text-leicht);
+            margin-top: 15px;
+            letter-spacing: 5px;
+        }
+
+        .cover-herzen {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px 0;
+            font-size: 1.8em;
+        }
+
+        .cover-herzen span:nth-child(1) { color: var(--rosa); }
+        .cover-herzen span:nth-child(2) { color: var(--lila); }
+        .cover-herzen span:nth-child(3) { color: var(--hellblau); }
+        .cover-herzen span:nth-child(4) { color: var(--rosa); }
+        .cover-herzen span:nth-child(5) { color: var(--lila); }
+    </style>
+</head>
+<body>
+
+    <div class="seite cover-seite">
+        <div class="cover-deko-oben">✦ ✧ ✦ ✧ ✦</div>
+
+        <div class="cover-herzen">
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+        </div>
+
+        <h1 class="cover-titel">Miras<br>Scrapbook</h1>
+
+        <div class="cover-name">~ von Mira ~</div>
+
+        <div class="cover-herzen">
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+        </div>
+
+        <div class="cover-deko-oben">✦ ✧ ✦ ✧ ✦</div>
+
+        <div class="cover-jahr">✨ 2 0 2 5 ✨</div>
+    </div>
+
+    <div class="nav-leiste" style="width: var(--seiten-breite); margin: 0 auto; padding: 15px 0;">
+        <a href="../index.html" class="nav-link">← Übersicht</a>
+        <span class="nav-seite">Cover</span>
+        <a href="01-titelseite.html" class="nav-link">Weiter →</a>
+    </div>
+
+</body>
+</html>
